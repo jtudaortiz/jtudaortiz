@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="172" viewBox="0 0 1200 172" role="img" aria-labelledby="title">
+  <title id="title">Transport planning, demand modelling and mobility analytics</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#284459"/></pattern>
+  </defs>
+  <rect width="1200" height="172" fill="#081c30"/>
+  <rect width="1200" height="172" fill="url(#grid)"/>
+  <g fill="none" stroke-width="7">
+    <path stroke="#419dad" d="M-10 18H102Q118 18 130 30L148 48Q160 60 176 60H324Q340 60 352 48L410 -10M600 60H736Q752 60 764 48L824 -12"/>
+    <path stroke="#ffbb57" d="M-10 90H294Q310 90 322 78L328 72Q340 60 356 60H600Q616 60 628 48L638 38Q650 26 666 26H892Q908 26 920 38L930 48Q942 60 958 60H1210"/>
+    <path stroke="#70e0d1" d="M-10 60H350L380 90H530L560 60H1040Q1056 60 1068 48L1112 4Q1124 -8 1140 -8"/>
+    <path stroke="#419dad" d="M1000 60H1054Q1070 60 1082 72L1088 78Q1100 90 1116 90H1210"/>
+  </g>
+  <g fill="#eaf7fa"><circle cx="64" cy="60" r="6"/><circle cx="270" cy="60" r="6"/><circle cx="460" cy="90" r="6"/><circle cx="705" cy="60" r="6"/><circle cx="845" cy="26" r="6"/><circle cx="1150" cy="90" r="6"/></g>
+  <g fill="#081c30" stroke="#fff" stroke-width="6"><circle cx="200" cy="60" r="14"/><circle cx="600" cy="60" r="14"/><circle cx="1000" cy="60" r="14"/></g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="bold" text-anchor="middle" fill="#f3f9ff">
+    <text x="200" y="140">Transport planning</text>
+    <text x="600" y="140">Demand modelling</text>
+    <text x="1000" y="140">Mobility analytics</text>
+  </g>
+</svg>
