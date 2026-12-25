@@ -5,7 +5,7 @@ Madrid, Spain · [LinkedIn](https://www.linkedin.com/in/jorgetudaortiz/)
 
 ![Transport planning, demand modelling and mobility analytics](assets/transport-network.svg)
 
-I work on passenger and freight demand forecasts, transport planning and traffic studies.
+I work on passenger and freight demand forecasts, transport planning, traffic studies and data platforms.
 I use Python, SQL and GIS to bring together demand, supply and service data for multiple planning porpuses.
 
 ## Python tools for transport planners
