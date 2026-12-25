@@ -1,13 +1,12 @@
 # Jorge Tuda Ortiz
 
-**Senior Transport Consultant · Civil Engineer**  
+**Senior Transport Consultant · Transport Modeller and movility analitics**  
 Madrid, Spain · [LinkedIn](https://www.linkedin.com/in/jorgetudaortiz/)
 
 ![Transport planning, demand modelling and mobility analytics](assets/transport-network.svg)
 
-I work on passenger and freight demand forecasts, railway planning and traffic studies. Over the past 12 years, I’ve helped build a metropolitan transport model for Dhaka, led future scenario modelling for Spain’s national passenger transport model and coordinated traffic impact studies for nine high-speed rail stations in the UAE.
-
-My current work focuses on rail passenger data. I use Python, SQL and GIS to bring together demand and service data so planners can examine how passenger loads vary by route and time of day.
+I work on passenger and freight demand forecasts, transport planning and traffic studies.
+I use Python, SQL and GIS to bring together demand, supply and service data for multiple planning porpuses.
 
 ## Python tools for transport planners
 
